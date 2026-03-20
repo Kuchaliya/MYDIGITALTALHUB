@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROHIT DIGITAL HUB | 200+ Premium Services</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #00d2ff;
+            --secondary: #3a7bd5;
+            --gold: #ffd700;
+            --dark: #050a18;
+            --glass: rgba(255, 255, 255, 0.05);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Rajdhani', sans-serif; }
+        
+        body { 
+            background: var(--dark); 
+            color: white; 
+            overflow-x: hidden;
+            background: radial-gradient(circle at top right, #1e3c72, transparent), 
+                        radial-gradient(circle at bottom left, #2a5298, transparent);
+            background-attachment: fixed;
+        }
+
+        /* Premium Oval Logo & Animated Title */
+        header {
+            padding: 20px 5%; background: rgba(0,0,0,0.5); backdrop-filter: blur(10px);
+            display: flex; align-items: center; justify-content: space-between;
+            border-bottom: 2px solid var(--primary); position: sticky; top: 0; z-index: 1000;
+        }
+
+        .logo-box { display: flex; align-items: center; gap: 15px; }
+        .rd-oval {
+            width: 80px; height: 55px; background: linear-gradient(45deg, var(--gold), #b8860b);
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            font-size: 28px; font-weight: 900; color: #000; box-shadow: 0 0 20px var(--gold);
+        }
+
+        .title-text h1 { 
+            font-size: 30px; letter-spacing: 2px; text-transform: uppercase;
+            background: linear-gradient(to right, #fff, var(--primary));
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 10px rgba(0, 210, 255, 0.5);
+        }
+
+        /* Centered Mega Menu */
+        nav { background: rgba(255,255,255,0.05); padding: 15px; display: flex; justify-content: center; gap: 20px; overflow-x: auto; }
+        nav a { color: white; text-decoration: none; font-weight: bold; padding: 8px 15px; border-radius: 5px; border: 1px solid var(--primary); transition: 0.3s; white-space: nowrap; font-size: 14px; }
+        nav a:hover { background: var(--primary); color: #000; box-shadow: 0 0 15px var(--primary); }
+
+        /* Banner Area (For Ads/Money) */
+        .ad-banner {
+            margin: 20px 5%; padding: 20px; background: linear-gradient(90deg, #ff416c, #ff4b2b);
+            border-radius: 15px; text-align: center; font-weight: 900; font-size: 20px;
+            animation: glow 2s infinite alternate; cursor: pointer;
+        }
+
+        /* Search Box */
+        .search-area { padding: 30px 5%; text-align: center; }
+        .search-bar { width: 100%; max-width: 600px; padding: 15px 25px; border-radius: 50px; border: none; background: var(--glass); color: white; border: 1px solid var(--primary); outline: none; font-size: 18px; }
+
+        /* Services Grid */
+        .mega-grid { display: grid; padding: 20px 5%; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+
+        .service-item {
+            background: var(--glass); border: 1px solid rgba(255,255,255,0.1);
+            padding: 25px 15px; border-radius: 15px; text-align: center;
+            transition: 0.4s; position: relative; overflow: hidden;
+            display: flex; flex-direction: column; align-items: center; gap: 10px;
+        }
+        .service-item:hover { 
+            background: rgba(0, 210, 255, 0.1); transform: translateY(-10px);
+            border-color: var(--primary); box-shadow: 0 10px 30px rgba(0, 210, 255, 0.3);
+        }
+        .service-item i { font-size: 35px; color: var(--primary); }
+        .service-item b { font-size: 16px; letter-spacing: 1px; }
+        .service-item p { font-size: 11px; opacity: 0.7; }
+
+        .go-link { 
+            margin-top: 10px; text-decoration: none; color: var(--gold); 
+            font-weight: 900; border: 1px solid var(--gold); padding: 5px 15px; 
+            border-radius: 4px; font-size: 12px; transition: 0.3s;
+        }
+        .go-link:hover { background: var(--gold); color: #000; }
+
+        /* Floating Contact */
+        .wa-chat { position: fixed; bottom: 30px; right: 30px; background: #25d366; color: white; padding: 15px 25px; border-radius: 50px; text-decoration: none; font-weight: 900; box-shadow: 0 0 20px #25d366; z-index: 1000; display: flex; align-items: center; gap: 10px; }
+
+        footer { background: #000; padding: 50px 5%; text-align: center; border-top: 2px solid var(--gold); }
+
+        @keyframes glow { from { box-shadow: 0 0 10px #ff416c; } to { box-shadow: 0 0 30px #ff4b2b; } }
+
+        @media (max-width: 600px) {
+            .mega-grid { grid-template-columns: repeat(2, 1fr); }
+            .title-text h1 { font-size: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-box">
+        <div class="rd-oval">RD</div>
+        <div class="title-text">
+            <h1>ROHIT DIGITAL HUB</h1>
+        </div>
+    </div>
+    <div style="color: var(--gold); font-weight: 900; font-size: 18px;"><i class="fas fa-phone"></i> 7417737884</div>
+</header>
+
+<div class="ad-banner">
+    🔥 धमाका ऑफर: सभी ऑनलाइन फॉर्म पर भारी छूट! संपर्क करें: 7417737884 🔥
+</div>
+
+<nav>
+    <a href="#">RECRUITMENT</a>
+    <a href="#">CERTIFICATES</a>
+    <a href="#">BANKING</a>
+    <a href="#">AADHAR/PAN</a>
+    <a href="#">FARMER</a>
+    <a href="#">UTILITY</a>
+</nav>
+
+<div class="search-area">
+    <input type="text" class="search-bar" placeholder="200+ सेवाओं में से कुछ भी सर्च करें...">
+</div>
+
+<div class="mega-grid">
+    <div class="service-item">
+        <i class="fas fa-person-military-pointing"></i>
+        <h3><b>INDIAN ARMY</b></h3>
+        <p>Agniveer Rally & Result</p>
+        <a href="https://joinindianarmy.nic.in/" class="go-link">APPLY NOW</a>
+    </div>
+
+    <div class="service-item">
+        <i class="fas fa-train"></i>
+        <h3><b>RAILWAY RPF</b></h3>
+        <p>New Constable Vacancy</p>
+        <a href="https://www.rrcb.gov.in/" class="go-link">APPLY NOW</a>
+    </div>
+
+    <div class="service-item">
+        <i class="fas fa-shield-alt"></i>
+        <h3><b>UP POLICE</b></h3>
+        <p>New Bharti 2026</p>
+        <a href="https://uppbpb.gov.in/" class="go-link">APPLY NOW</a>
+    </div>
+
+    <div class="service-item">
+        <i class="fas fa-id-badge"></i>
+        <h3><b>SSC PORTAL</b></h3>
+        <p>GD, MTS, CGL Forms</p>
+        <a href="https://ssc.gov.in/" class="go-link">APPLY NOW</a>
+    </div>
+
+    <div class="service-item">
+        <i class="fas fa-fingerprint"></i>
+        <h3><b>AADHAR CARD</b></h3>
+        <p>Download & Update</p>
+        <a href="https://myaadhaar.uidai.gov.in/" class="go-link">OPEN SITE</a>
+    </div>
+
+    <div class="service-item">
+        <i class="fas fa-id-card"></i>
+        <h3><b>PAN CARD</b></h3>
+        <p>New & Correction</p>
+        <a href="https://www.onlineservices.nsdl.com/" class="go-link">OPEN SITE</a>
+    </div>
+
+    <div class="service-item">
+        <i class="fas fa-vote-yea"></i>
+        <h3><b>VOTER ID</b></h3>
+        <p>New Registration</p>
+        <a href="https://www.nvsp.in/" class="go-link">OPEN SITE</a>
+    </div>
+
+    <div class="service-item">
+        <i class="fas fa-file-alt"></i>
+        <h3><b>DOMICILE</b></h3>
+        <p>निवास प्रमाण पत्र</p>
+        <a href="https://edistrict.up.gov.in/" class="go-link">APPLY</a>
+    </div>
+
+    <div class="service-item">
+        <i class="fas fa-users"></i>
+        <h3><b>CASTE CERT</b></h3>
+        <p>जाति प्रमाण पत्र</p>
+        <a href="https://edistrict.up.gov.in/" class="go-link">APPLY</a>
+    </div>
+
+    <div class="service-item">
+        <i class="fas fa-wallet"></i>
+        <h3><b>INCOME CERT</b></h3>
+        <p>आय प्रमाण पत्र</p>
+        <a href="https://edistrict.up.gov.in/" class="go-link">APPLY</a>
+    </div>
+
+    <div class="service-item">
+        <i class="fas fa-map-marked-alt"></i>
+        <h3><b>BHULEKH</b></h3>
+        <p>खतौली की नकल</p>
+        <a href="https://upbhulekh.gov.in/" class="go-link">CHECK</a>
+    </div>
+
+    <div class="service-item">
+        <i class="fas fa-hand-holding-usd"></i>
+        <h3><b>PM KISAN</b></h3>
+        <p>सम्मान निधि स्टेटस</p>
+        <a href="https://pmkisan.gov.in/" class="go-link">CHECK</a>
+    </div>
+
+    <div class="service-item">
+        <i class="fas fa-piggy-bank"></i>
+        <h3><b>PF / EPFO</b></h3>
+        <p>पैसा निकालें / पासबुक</p>
+        <a href="https://unifiedportal-mem.epfindia.gov.in/" class="go-link">LOGIN</a>
+    </div>
+
+    <div class="service-item">
+        <i class="fas fa-lightbulb"></i>
+        <h3><b>BIJLI BILL</b></h3>
+        <p>UPPCL Bill Online</p>
+        <a href="https://www.uppclonline.com/" class="go-link">PAY NOW</a>
+    </div>
+
+    <div class="service-item">
+        <i class="fas fa-graduation-cap"></i>
+        <h3><b>SCHOLARSHIP</b></h3>
+        <p>UP Scholarship Status</p>
+        <a href="https://scholarship.up.gov.in/" class="go-link">CHECK</a>
+    </div>
+
+    <div class="service-item">
+        <i class="fas fa-heartbeat"></i>
+        <h3><b>AYUSHMAN</b></h3>
+        <p>Health Card Apply</p>
+        <a href="https://ayushmanbharat.mp.gov.in/" class="go-link">OPEN</a>
+    </div>
+
+</div>
+
+<a href="https://wa.me/917417737884" class="wa-chat" target="_blank">
+    <i class="fab fa-whatsapp"></i> रोहित भाई से बात करें
+</a>
+
+<footer>
+    <h2 style="color: var(--gold);">ROHIT DIGITAL HUB - 200+ MEGA PORTAL</h2>
+    <p>CSC Expert & Web Developer | Phone: 7417737884</p>
+    <div style="margin-top: 20px; font-size: 12px; opacity: 0.5;">
+        नोट: यह एक प्राइवेट पोर्टल है जो सभी सरकारी लिंक को एक जगह प्रदान करता है। <br>
+        © 2026 Developed by Rohit.
+    </div>
+</footer>
+
+<script>
+    // Real-time Search Logic
+    document.querySelector('.search-bar').addEventListener('keyup', (e) => {
+        let val = e.target.value.toLowerCase();
+        document.querySelectorAll('.service-item').forEach(item => {
+            let text = item.innerText.toLowerCase();
+            item.style.display = text.includes(val) ? 'flex' : 'none';
+        });
+    });
+</script>
+
+</body>
+</html>
